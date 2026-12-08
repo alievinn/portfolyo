@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Elif Kaya ile iletişime geçin" />
+    <title>İletişim | Elif Kaya</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">Elif<span>.dev</span></a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Menüyü aç/kapat"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Hakkımda</a></li>
+          <li><a href="projects.html">Projelerim</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-header">
+        <div class="container">
+          <h1>İletişim</h1>
+          <p>Soru, öneri veya iş birliği için formu doldurabilirsiniz</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <aside class="contact-info">
+            <h2>İletişim Bilgileri</h2>
+            <ul>
+              <li><span>📧</span> elif.kaya@ornek.com</li>
+              <li><span>📍</span> İzmir, Türkiye</li>
+              <li><span>💼</span> linkedin.com/in/elifkaya</li>
+              <li><span>🐙</span> github.com/elifkaya</li>
+            </ul>
+            <p>Genellikle 24 saat içinde dönüş yapıyorum.</p>
+          </aside>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Ad Soyad *</label>
+              <input type="text" id="name" name="name" placeholder="Adınız ve soyadınız" />
+              <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta *</label>
+              <input type="email" id="email" name="email" placeholder="ornek@mail.com" />
+              <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+              <label for="subject">Konu *</label>
+              <select id="subject" name="subject">
+                <option value="">Bir konu seçin</option>
+                <option value="staj">Staj / İş Teklifi</option>
+                <option value="proje">Proje İş Birliği</option>
+                <option value="soru">Genel Soru</option>
+              </select>
+              <small class="error-msg"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Mesajınız *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Mesajınızı yazın (en az 10 karakter)"
+              ></textarea>
+              <small class="error-msg"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">Gönder</button>
+            <div class="form-alert" id="formAlert" role="alert"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span class="year"></span> Elif Kaya. Tüm hakları saklıdır.</p>
+        <ul class="social">
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Yukarı çık">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
