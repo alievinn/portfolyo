@@ -3,14 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Elif Kaya'nın geliştirdiği projeler" />
-    <title>Projelerim | Elif Kaya</title>
+    <meta name="description" content="Ali Evin'in Gosht Burger için geliştirdiği projeler" />
+    <title>Projelerim | Ali Evin</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header class="site-header">
       <nav class="navbar container">
-        <a href="index.html" class="logo">Elif<span>.dev</span></a>
+        <a href="index.html" class="logo">Ali<span>Evin</span></a>
         <button
           class="nav-toggle"
           id="navToggle"
@@ -25,7 +25,7 @@
           <li><a href="projects.html">Projelerim</a></li>
           <li><a href="contact.html">İletişim</a></li>
         </ul>
-        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir">🌙</button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir">☀️</button>
       </nav>
     </header>
 
@@ -33,7 +33,7 @@
       <section class="page-header">
         <div class="container">
           <h1>Projelerim</h1>
-          <p>Ders, kişisel ilgi ve hackathon süreçlerinde geliştirdiğim çalışmalar</p>
+          <p>Gosht Burger için uçtan uca geliştirdiğim, canlıda kullanılan sistemler</p>
         </div>
       </section>
 
@@ -41,118 +41,128 @@
         <div class="container">
           <div class="filters" id="filters">
             <button class="filter-btn active" data-filter="all">Tümü</button>
-            <button class="filter-btn" data-filter="web">Web</button>
-            <button class="filter-btn" data-filter="oyun">Oyun</button>
-            <button class="filter-btn" data-filter="python">Python</button>
+            <button class="filter-btn" data-filter="web">Web & QR Menü</button>
+            <button class="filter-btn" data-filter="panel">Yönetim Panelleri</button>
           </div>
 
           <div class="projects-grid">
             <article class="project-card" data-category="web">
               <div class="project-img">
-                <img src="images/proje1.svg" alt="Hava durumu uygulaması ekran görüntüsü" />
-                <span class="project-tag">Web</span>
+                <img src="images/proje1.svg" alt="Gosht Burger web sitesi görseli" />
+                <span class="project-tag">Web Sitesi</span>
               </div>
               <div class="project-body">
-                <h3>Hava Durumu Uygulaması</h3>
+                <h3>Gosht Burger Web Sitesi</h3>
                 <p>
-                  Kullanıcının girdiği şehre göre anlık sıcaklık, nem ve rüzgâr bilgisini gösteren,
-                  5 günlük tahmin sunan duyarlı bir web uygulaması.
+                  Markanın tanıtım sitesi: menü, şubeler, franchise başvurusu, sepet ve geri
+                  bildirim akışlarını içeren, mobil uyumlu modern web sitesi.
                 </p>
                 <ul class="tech-list">
-                  <li>HTML5</li>
-                  <li>CSS3</li>
-                  <li>JavaScript</li>
-                  <li>Fetch API</li>
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Tailwind CSS</li>
+                  <li>Firebase</li>
                 </ul>
                 <button class="btn btn-small details-btn">Detayları Göster</button>
                 <div class="project-details">
-                  <p>
-                    Bu projede ilk kez harici bir API ile çalıştım. Asenkron veri çekme
-                    (async/await), hata yönetimi ve son aranan şehirlerin tarayıcıda saklanması
-                    özelliklerini ekledim.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card" data-category="oyun">
-              <div class="project-img">
-                <img src="images/proje2.svg" alt="Hafıza kartı oyunu ekran görüntüsü" />
-                <span class="project-tag">Oyun</span>
-              </div>
-              <div class="project-body">
-                <h3>Hafıza Kartı Oyunu</h3>
-                <p>
-                  Kartların karıştırılıp eşlerinin bulunmaya çalışıldığı, süre ve hamle sayacı
-                  bulunan klasik bir tarayıcı oyunu.
-                </p>
-                <ul class="tech-list">
-                  <li>HTML5</li>
-                  <li>CSS Animasyon</li>
-                  <li>JavaScript</li>
-                </ul>
-                <button class="btn btn-small details-btn">Detayları Göster</button>
-                <div class="project-details">
-                  <p>
-                    Fisher–Yates karıştırma algoritmasını kullandım. Kartların dönme efekti tamamen
-                    CSS 3D transform ile yapıldı; en iyi skor localStorage'da tutuluyor.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card" data-category="python">
-              <div class="project-img">
-                <img src="images/proje3.svg" alt="Öğrenci not analizi grafikleri" />
-                <span class="project-tag">Python</span>
-              </div>
-              <div class="project-body">
-                <h3>Öğrenci Not Analizi</h3>
-                <p>
-                  Bir sınıfın sınav notlarını CSV dosyasından okuyup ortalama, standart sapma ve
-                  harf notu dağılımını grafiklerle raporlayan bir Python aracı.
-                </p>
-                <ul class="tech-list">
-                  <li>Python</li>
-                  <li>Pandas</li>
-                  <li>Matplotlib</li>
-                </ul>
-                <button class="btn btn-small details-btn">Detayları Göster</button>
-                <div class="project-details">
-                  <p>
-                    Programlamaya Giriş dersi dönem projesi olarak hazırlandı. Çan eğrisine göre
-                    harf notu hesaplama fonksiyonu ve PDF rapor çıktısı eklendi.
-                  </p>
+                  <ul class="feature-list">
+                    <li>Kategorili menü ve ürün detayları</li>
+                    <li>Şubeler sayfası</li>
+                    <li>Franchise başvuru formu</li>
+                    <li>Sepet, sadakat ve geri bildirim pencereleri</li>
+                    <li>Yönetici paneli ile içerik güncelleme</li>
+                  </ul>
                 </div>
               </div>
             </article>
 
             <article class="project-card" data-category="web">
               <div class="project-img">
-                <img
-                  src="images/proje4.svg"
-                  alt="Yapılacaklar listesi uygulaması ekran görüntüsü"
-                />
-                <span class="project-tag">Web</span>
+                <img src="images/proje2.svg" alt="Gosht QR menü görseli" />
+                <span class="project-tag">QR Menü</span>
               </div>
               <div class="project-body">
-                <h3>Yapılacaklar Listesi</h3>
+                <h3>Gosht QR Menü</h3>
                 <p>
-                  Görev ekleme, silme, tamamlandı olarak işaretleme ve filtreleme özellikleri olan
-                  sade bir To-Do uygulaması.
+                  Masadaki QR kodu okutan müşterinin telefonunda açılan dijital menü. Ürünler ve
+                  fiyatlar panelden anında güncellenir, baskı maliyeti ortadan kalkar.
                 </p>
                 <ul class="tech-list">
-                  <li>HTML5</li>
-                  <li>CSS3</li>
-                  <li>JavaScript</li>
-                  <li>LocalStorage</li>
+                  <li>React</li>
+                  <li>Firebase</li>
+                  <li>Responsive Tasarım</li>
                 </ul>
                 <button class="btn btn-small details-btn">Detayları Göster</button>
                 <div class="project-details">
-                  <p>
-                    DOM manipülasyonu ve olay dinleyicileri (event listener) konusunu pekiştirmek
-                    için geliştirdim. Sürükle-bırak ile görev sıralama özelliği bulunuyor.
-                  </p>
+                  <ul class="feature-list">
+                    <li>QR kod ile tek dokunuşla menüye erişim</li>
+                    <li>Kategorilere göre hızlı gezinme</li>
+                    <li>Ürün fotoğrafı, açıklama ve fiyat</li>
+                    <li>Fiyat değişikliği anında yayında</li>
+                    <li>Telefon ekranına özel hafif tasarım</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="panel">
+              <div class="project-img">
+                <img src="images/proje3.svg" alt="Gosht muhasebe paneli görseli" />
+                <span class="project-tag">Yönetim Paneli</span>
+              </div>
+              <div class="project-body">
+                <h3>Gosht Muhasebe</h3>
+                <p>
+                  Restoranın tüm gelir ve giderlerini takip eden bulut tabanlı muhasebe sistemi. Ay
+                  sonunda kâr/zarar tablosu otomatik çıkar.
+                </p>
+                <ul class="tech-list">
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Firestore</li>
+                  <li>Vercel</li>
+                </ul>
+                <button class="btn btn-small details-btn">Detayları Göster</button>
+                <div class="project-details">
+                  <ul class="feature-list">
+                    <li>
+                      10 modül: gün sonu ciro, satın alma, personel, sabit giderler, faturalar,
+                      tedarikçi borçları, kâr/zarar…
+                    </li>
+                    <li>Trendyol, Yemeksepeti, Getir ve Migros platform gelirleri takibi</li>
+                    <li>Son 6 ayın ciro–gider–kâr karşılaştırma grafiği</li>
+                    <li>Rol bazlı çoklu kullanıcı ve işlem kaydı (log)</li>
+                    <li>Personel, tedarikçi ve kategori yönetimi için admin paneli</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-category="panel">
+              <div class="project-img">
+                <img src="images/proje4.svg" alt="Gosht şube yönetimi paneli görseli" />
+                <span class="project-tag">Yönetim Paneli</span>
+              </div>
+              <div class="project-body">
+                <h3>Gosht Şube Yönetimi</h3>
+                <p>
+                  Birden fazla şubeyi tek merkezden yöneten ayrı bir sistem. Genel müdür tüm
+                  şubelerin verisini tek ekranda görür, her şube kendi alanında çalışır.
+                </p>
+                <ul class="tech-list">
+                  <li>Next.js</li>
+                  <li>Firebase</li>
+                  <li>Rol Bazlı Yetki</li>
+                </ul>
+                <button class="btn btn-small details-btn">Detayları Göster</button>
+                <div class="project-details">
+                  <ul class="feature-list">
+                    <li>Genel müdür paneli: tüm şubeler tek ekranda</li>
+                    <li>Her şube için ayrı kullanıcı ve yetki alanı</li>
+                    <li>Ortak kategoriler, şubeye özel tedarikçi ve personel</li>
+                    <li>Mevcut muhasebe verisinden tamamen bağımsız ve güvenli mimari</li>
+                    <li>Silme/değiştirme öncesi onay ve işlem kaydı</li>
+                  </ul>
                 </div>
               </div>
             </article>
@@ -163,10 +173,9 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>&copy; <span class="year"></span> Elif Kaya. Tüm hakları saklıdır.</p>
+        <p>&copy; <span class="year"></span> Ali Evin. Tüm hakları saklıdır.</p>
         <ul class="social">
-          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/alievinn" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
       </div>
     </footer>

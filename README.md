@@ -8,7 +8,7 @@ Saf HTML5, CSS3 ve JavaScript ile (Bootstrap vb. hazır şablon kullanılmadan) 
 portfolyo/
 ├── index.html        → Ana Sayfa
 ├── about.html        → Hakkımda (özgeçmiş, eğitim, yetenekler, ilgi alanları)
-├── projects.html     → Projelerim (4 proje kartı, hover efektleri, filtreleme)
+├── projects.html     → Projelerim (4 Gosht projesi, hover efektleri, filtreleme)
 ├── contact.html      → İletişim (JavaScript doğrulamalı form)
 ├── css/
 │   └── style.css     → Tüm stiller (sayfa içi style="" kullanılmadı)
@@ -33,4 +33,4 @@ portfolyo/
 2. `Live Server` eklentisini kurun, `index.html` üzerinde sağ tık → **Open with Live Server**.
 3. Kodları biçimlendirmek için `Prettier - Code formatter` eklentisi ile `Shift + Alt + F` kullanabilirsiniz.
 
-> Not: İsim, okul ve proje bilgileri örnektir; kendi bilgilerinizle değiştiriniz.
+> Not: Canlı site: https://portfolyo-alievinn.vercel.app

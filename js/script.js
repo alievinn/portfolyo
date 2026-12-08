@@ -1,5 +1,5 @@
 /* ==========================================================
-   Elif Kaya Portfolyo - Ana JavaScript Dosyası
+   Ali Evin Portfolyo - Ana JavaScript Dosyası
    ========================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -53,16 +53,18 @@ function initThemeToggle() {
     /* localStorage kullanılamıyorsa varsayılan tema */
   }
 
-  if (saved === "dark") {
-    document.body.classList.add("dark");
-    btn.textContent = "☀️";
+  // Varsayılan tema koyu; kullanıcı açık temayı seçtiyse onu uygula
+  btn.textContent = "☀️";
+  if (saved === "light") {
+    document.body.classList.add("light");
+    btn.textContent = "🌙";
   }
 
   btn.addEventListener("click", () => {
-    const isDark = document.body.classList.toggle("dark");
-    btn.textContent = isDark ? "☀️" : "🌙";
+    const isLight = document.body.classList.toggle("light");
+    btn.textContent = isLight ? "🌙" : "☀️";
     try {
-      localStorage.setItem("theme", isDark ? "dark" : "light");
+      localStorage.setItem("theme", isLight ? "light" : "dark");
     } catch (e) {
       /* yoksay */
     }
@@ -99,7 +101,7 @@ function initTypingEffect() {
   const target = document.getElementById("typingText");
   if (!target) return;
 
-  const words = ["Bilgisayar Mühendisliği Öğrencisi", "Front-End Geliştirici", "Problem Çözücü"];
+  const words = ["Bilgisayar Mühendisi", "Full-Stack Web Geliştirici", "Restoran Teknolojileri"];
   let wordIndex = 0;
   let charIndex = 0;
   let deleting = false;

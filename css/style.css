@@ -1,12 +1,30 @@
 /* ==========================================================
-   Elif Kaya Portfolyo - Ana Stil Dosyası
+   Ali Evin Portfolyo - Ana Stil Dosyası
    ========================================================== */
 
 /* ---------- Değişkenler (açık tema) ---------- */
 :root {
+  --primary: #818cf8;
+  --primary-dark: #6366f1;
+  --accent: #f97316;
+  --bg: #0b1120;
+  --bg-alt: #131c2e;
+  --text: #e5e7eb;
+  --text-muted: #94a3b8;
+  --card: #162034;
+  --border: #26324a;
+  --success: #22c55e;
+  --error: #f87171;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 36px rgba(99, 102, 241, 0.28);
+  --radius: 14px;
+  --transition: 0.3s ease;
+}
+
+/* ---------- Açık tema (isteğe bağlı) ---------- */
+body.light {
   --primary: #4f46e5;
   --primary-dark: #3730a3;
-  --accent: #f59e0b;
   --bg: #ffffff;
   --bg-alt: #f4f5fb;
   --text: #1f2937;
@@ -16,20 +34,6 @@
   --success: #16a34a;
   --error: #dc2626;
   --shadow: 0 4px 14px rgba(31, 41, 55, 0.08);
-  --shadow-lg: 0 16px 32px rgba(79, 70, 229, 0.22);
-  --radius: 14px;
-  --transition: 0.3s ease;
-}
-
-/* ---------- Koyu tema ---------- */
-body.dark {
-  --bg: #0f172a;
-  --bg-alt: #1e293b;
-  --text: #e5e7eb;
-  --text-muted: #94a3b8;
-  --card: #1e293b;
-  --border: #334155;
-  --shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
 }
 
 /* ---------- Temel ayarlar ---------- */
@@ -316,7 +320,7 @@ ul {
 }
 
 .page-header {
-  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  background: linear-gradient(135deg, #312e81 0%, #1e1b4b 55%, #7c2d12 130%);
   color: #fff;
   text-align: center;
   padding: 4rem 0;
@@ -406,7 +410,7 @@ ul {
 /* ---------- CTA ---------- */
 .cta {
   text-align: center;
-  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  background: linear-gradient(135deg, #312e81 0%, #1e1b4b 55%, #7c2d12 130%);
   color: #fff;
   padding: 3.5rem 2rem;
   border-radius: var(--radius);
@@ -419,7 +423,7 @@ ul {
 
 .cta .btn-primary {
   background: #fff;
-  color: var(--primary);
+  color: #312e81;
   border-color: #fff;
 }
 
@@ -559,7 +563,8 @@ ul {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: 2rem;
 }
 
@@ -617,7 +622,7 @@ ul {
   color: #fff;
   font-weight: 700;
   font-size: 1.2rem;
-  background: rgba(79, 70, 229, 0.55);
+  background: rgba(49, 46, 129, 0.6);
   opacity: 0;
   transition: opacity var(--transition);
 }
@@ -632,7 +637,7 @@ ul {
   left: 12px;
   z-index: 1;
   background: var(--accent);
-  color: #1f2937;
+  color: #fff;
   font-size: 0.75rem;
   font-weight: 700;
   padding: 0.25rem 0.7rem;
@@ -670,7 +675,7 @@ ul {
 }
 
 .project-details.open {
-  max-height: 300px;
+  max-height: 600px;
 }
 
 .project-details p {
@@ -779,18 +784,19 @@ ul {
 }
 
 .form-alert.alert-error {
-  background: #fee2e2;
+  background: rgba(248, 113, 113, 0.12);
   color: var(--error);
 }
 
 .form-alert.alert-success {
-  background: #dcfce7;
+  background: rgba(34, 197, 94, 0.12);
   color: var(--success);
 }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: #111827;
+  background: #060a14;
+  border-top: 1px solid var(--border);
   color: #d1d5db;
   padding: 1.8rem 0;
 }
@@ -849,7 +855,8 @@ ul {
   }
 
   .contact-layout,
-  .about-intro {
+  .about-intro,
+  .projects-grid {
     grid-template-columns: 1fr;
   }
 
@@ -937,4 +944,16 @@ ul {
     flex-direction: column;
     text-align: center;
   }
+}
+
+/* ---------- Proje özellik listesi ---------- */
+.feature-list {
+  margin: 0.8rem 0 0;
+  padding-left: 1.1rem;
+  list-style: disc;
+  color: var(--text-muted);
+}
+
+.feature-list li {
+  margin-bottom: 0.25rem;
 }

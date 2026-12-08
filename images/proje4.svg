@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
-<rect width="640" height="400" fill="url(#g)"/>
-<rect x="70" y="50" width="500" height="300" rx="16" fill="#ffffff" opacity="0.95"/>
-<rect x="70" y="50" width="500" height="36" rx="16" fill="#e5e7eb"/><rect x="70" y="70" width="500" height="16" fill="#e5e7eb"/>
-<circle cx="96" cy="68" r="6" fill="#ef4444"/><circle cx="116" cy="68" r="6" fill="#f59e0b"/><circle cx="136" cy="68" r="6" fill="#22c55e"/>
-<rect x="130" y="115" width="380" height="44" rx="10" fill="#f3f4f6"/><rect x="146" y="127" width="20" height="20" rx="5" fill="#22c55e" stroke="#9ca3af"/><rect x="182" y="132" width="220" height="10" rx="5" fill="#9ca3af"/><rect x="130" y="173" width="380" height="44" rx="10" fill="#f3f4f6"/><rect x="146" y="185" width="20" height="20" rx="5" fill="#22c55e" stroke="#9ca3af"/><rect x="182" y="190" width="180" height="10" rx="5" fill="#9ca3af"/><rect x="130" y="231" width="380" height="44" rx="10" fill="#f3f4f6"/><rect x="146" y="243" width="20" height="20" rx="5" fill="#ffffff" stroke="#9ca3af"/><rect x="182" y="248" width="250" height="10" rx="5" fill="#9ca3af"/><rect x="130" y="289" width="380" height="44" rx="10" fill="#f3f4f6"/><rect x="146" y="301" width="20" height="20" rx="5" fill="#ffffff" stroke="#9ca3af"/><rect x="182" y="306" width="160" height="10" rx="5" fill="#9ca3af"/>
-</svg>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0b1120"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/><g stroke="#818cf8" stroke-width="3" stroke-dasharray="6 6" fill="none"><path d="M320 150 L150 270"/><path d="M320 150 L320 280"/><path d="M320 150 L490 270"/></g>
+<rect x="220" y="60" width="200" height="96" rx="16" fill="#0f172a" stroke="#818cf8" stroke-width="3"/>
+<text x="320" y="98" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle">Genel Müdür Paneli</text>
+<text x="320" y="124" font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle">Tüm şubeler tek ekranda</text><rect x="75" y="260" width="150" height="96" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<path d="M130 300 l20 -16 l20 16 v22 h-40z" fill="#f97316"/><rect x="144" y="308" width="12" height="14" fill="#1e293b"/>
+<text x="150" y="342" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Şube 1</text><rect x="245" y="260" width="150" height="96" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<path d="M300 300 l20 -16 l20 16 v22 h-40z" fill="#f97316"/><rect x="314" y="308" width="12" height="14" fill="#1e293b"/>
+<text x="320" y="342" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Şube 2</text><rect x="415" y="260" width="150" height="96" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<path d="M470 300 l20 -16 l20 16 v22 h-40z" fill="#f97316"/><rect x="484" y="308" width="12" height="14" fill="#1e293b"/>
+<text x="490" y="342" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Şube 3</text></svg>
