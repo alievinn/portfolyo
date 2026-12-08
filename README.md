@@ -32,7 +32,7 @@ portfolyo/
 | Özgeçmiş, eğitim, ilgi alanları   | `about.html`                                                                                                         |
 | En az 3 proje (görsel + açıklama) | `projects.html` – 6 proje                                                                                            |
 | Hover efektleri                   | Proje kartı yükselir ve gölgelenir, görsel büyür, "İncele →" katmanı belirir                                         |
-| Harici `script.js`                | `js/script.js` – yazı efekti, tema, sayaç, kaydırma animasyonu, yetenek çubukları, filtre, detay aç/kapa, yukarı çık |
+| Harici `script.js`                | `js/script.js` – yazı efekti, sayaç, kaydırma animasyonu, yetenek çubukları, filtre, detay aç/kapa, yukarı çık |
 | Boş alan kontrolü                 | İletişim formunda tüm alanlar denetlenir                                                                             |
 | E-posta geçerlilik kontrolü       | Regex ile kontrol (`ad@alan.com`)                                                                                    |
 | Uyarı ve form sıfırlama           | Hatalı durumda alan altı uyarı + `alert`; başarılı gönderimde mesaj ve `form.reset()`                                |

@@ -5,7 +5,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   setActiveNavLink();
   initMobileMenu();
-  initThemeToggle();
   initHeaderShadowAndBackToTop();
   setFooterYear();
   initTypingEffect();
@@ -14,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initSkillBars();
   initProjectFilters();
   initProjectDetails();
-  initCvButton();
   initContactForm();
 });
 
@@ -41,37 +39,7 @@ function initMobileMenu() {
   });
 }
 
-/* ---------- 3. Açık / koyu tema (tercih hatırlanır) ---------- */
-function initThemeToggle() {
-  const btn = document.getElementById("themeToggle");
-  if (!btn) return;
-
-  let saved = null;
-  try {
-    saved = localStorage.getItem("theme");
-  } catch (e) {
-    /* localStorage kullanılamıyorsa varsayılan tema */
-  }
-
-  // Varsayılan tema koyu; kullanıcı açık temayı seçtiyse onu uygula
-  btn.textContent = "☀️";
-  if (saved === "light") {
-    document.body.classList.add("light");
-    btn.textContent = "🌙";
-  }
-
-  btn.addEventListener("click", () => {
-    const isLight = document.body.classList.toggle("light");
-    btn.textContent = isLight ? "🌙" : "☀️";
-    try {
-      localStorage.setItem("theme", isLight ? "light" : "dark");
-    } catch (e) {
-      /* yoksay */
-    }
-  });
-}
-
-/* ---------- 4. Kaydırınca header gölgesi + yukarı çık butonu ---------- */
+/* ---------- 3. Kaydırınca header gölgesi + yukarı çık butonu ---------- */
 function initHeaderShadowAndBackToTop() {
   const header = document.querySelector(".site-header");
   const backBtn = document.getElementById("backToTop");
@@ -89,14 +57,14 @@ function initHeaderShadowAndBackToTop() {
   }
 }
 
-/* ---------- 5. Footer'da güncel yıl ---------- */
+/* ---------- 4. Footer'da güncel yıl ---------- */
 function setFooterYear() {
   document.querySelectorAll(".year").forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
 }
 
-/* ---------- 6. Ana sayfada yazı yazma efekti ---------- */
+/* ---------- 5. Ana sayfada yazı yazma efekti ---------- */
 function initTypingEffect() {
   const target = document.getElementById("typingText");
   if (!target) return;
@@ -125,7 +93,7 @@ function initTypingEffect() {
   tick();
 }
 
-/* ---------- 7. Kaydırınca beliren kartlar ---------- */
+/* ---------- 6. Kaydırınca beliren kartlar ---------- */
 function initRevealOnScroll() {
   const items = document.querySelectorAll(".reveal");
   if (!items.length) return;
@@ -145,7 +113,7 @@ function initRevealOnScroll() {
   items.forEach((item) => observer.observe(item));
 }
 
-/* ---------- 8. Sayaç animasyonu (Ana sayfa) ---------- */
+/* ---------- 7. Sayaç animasyonu (Ana sayfa) ---------- */
 function initCounters() {
   const counters = document.querySelectorAll(".stat-number");
   if (!counters.length) return;
@@ -177,7 +145,7 @@ function initCounters() {
   counters.forEach((c) => observer.observe(c));
 }
 
-/* ---------- 9. Yetenek çubukları (Hakkımda) ---------- */
+/* ---------- 8. Yetenek çubukları (Hakkımda) ---------- */
 function initSkillBars() {
   const bars = document.querySelectorAll(".skill-fill");
   if (!bars.length) return;
@@ -197,7 +165,7 @@ function initSkillBars() {
   bars.forEach((bar) => observer.observe(bar));
 }
 
-/* ---------- 10. Proje filtreleme ---------- */
+/* ---------- 9. Proje filtreleme ---------- */
 function initProjectFilters() {
   const buttons = document.querySelectorAll(".filter-btn");
   const cards = document.querySelectorAll(".project-card");
@@ -217,7 +185,7 @@ function initProjectFilters() {
   });
 }
 
-/* ---------- 11. Proje detaylarını aç / kapat ---------- */
+/* ---------- 10. Proje detaylarını aç / kapat ---------- */
 function initProjectDetails() {
   document.querySelectorAll(".details-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -228,18 +196,7 @@ function initProjectDetails() {
   });
 }
 
-/* ---------- 12. CV butonu (örnek bilgilendirme) ---------- */
-function initCvButton() {
-  const btn = document.getElementById("cvButton");
-  if (!btn) return;
-  btn.addEventListener("click", (e) => {
-    e.preventDefault();
-    btn.textContent = "CV yakında eklenecek 🙂";
-    setTimeout(() => (btn.textContent = "Özgeçmişi İndir (PDF)"), 2000);
-  });
-}
-
-/* ---------- 13. İletişim formu doğrulama ---------- */
+/* ---------- 11. İletişim formu doğrulama ---------- */
 function initContactForm() {
   const form = document.getElementById("contactForm");
   if (!form) return;
@@ -314,13 +271,13 @@ function initContactForm() {
     const allValid = results.every(Boolean);
 
     if (!allValid) {
-      showAlert("error", "⚠️ Lütfen hatalı veya boş alanları düzeltin.");
+      showAlert("error", "Lütfen işaretli alanları kontrol edin.");
       alert("Form gönderilemedi! Lütfen tüm alanları doğru şekilde doldurun.");
       return;
     }
 
     const name = fields.name.value.trim();
-    showAlert("success", `✅ Teşekkürler ${name}! Mesajınız başarıyla gönderildi.`);
+    showAlert("success", `Teşekkürler ${name}, mesajınız alındı.`);
 
     // Formu sıfırla
     form.reset();

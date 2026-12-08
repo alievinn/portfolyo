@@ -25,7 +25,6 @@
           <li><a href="projects.html">Projelerim</a></li>
           <li><a href="contact.html">İletişim</a></li>
         </ul>
-        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir">☀️</button>
       </nav>
     </header>
 
@@ -41,19 +40,18 @@
         <div class="container about-intro">
           <img src="images/profil.svg" alt="Ali Evin baş harfleri" class="about-photo" />
           <div>
-            <h2>Merhaba! 👋</h2>
+            <h2>Kısaca</h2>
             <p>
-              Ben Ali Evin, bilgisayar mühendisiyim. Yazılımı en çok, gerçek bir işin gerçek
-              sorunlarını çözerken öğrendim. Gosht Burger markası için geliştirdiğim projelerde;
-              müşterinin gördüğü web sitesi ve QR menüden, işletmenin arka tarafındaki muhasebe ve
-              şube yönetimine kadar uçtan uca çalıştım.
+              Bilgisayar mühendisiyim. Gosht Burger için geliştirdiğim projelerde, müşterinin
+              kullandığı web sitesi ve QR menüden işletmenin arka ofisindeki POS, kurye, muhasebe ve
+              şube yönetimi sistemlerine kadar ürünün tüm katmanlarında çalıştım.
             </p>
             <p>
-              Önceliğim her zaman verinin güvende olması ve sistemin kullanan kişi için sade
-              olmasıdır. Rol bazlı yetkilendirme, işlem kayıtları (log) ve her değişiklikten önce
-              yedekleme gibi alışkanlıkları projelerimin temeline koyuyorum.
+              Geliştirdiğim sistemlerde veri güvenliğini ve kullanım kolaylığını esas alıyorum. Rol
+              bazlı yetkilendirme, işlem kayıtları ve düzenli yedekleme projelerimin standart
+              parçalarıdır.
             </p>
-            <a href="projects.html" class="btn btn-primary">Projelerimi İncele</a>
+            <a href="projects.html" class="btn btn-primary">Projeleri İncele</a>
           </div>
         </div>
       </section>
@@ -75,7 +73,9 @@
             <li class="timeline-item reveal">
               <span class="timeline-date">Uygulamalı Deneyim</span>
               <h3>Gosht Burger – Yazılım Projeleri</h3>
-              <p class="timeline-place">Web sitesi, QR menü, muhasebe ve şube yönetimi</p>
+              <p class="timeline-place">
+                Web sitesi, QR menü, POS, kurye takip, muhasebe ve şube yönetimi
+              </p>
               <p>
                 Next.js, React, TypeScript ve Firebase ile çok kullanıcılı, canlıda çalışan
                 sistemler kurdum; GitHub ve Vercel ile sürekli yayınlama süreçlerini yönettim.
@@ -122,22 +122,41 @@
           <h2 class="section-title">İlgi Alanlarım</h2>
           <div class="grid-4">
             <div class="interest reveal">
-              <span>🍔</span>
+              <div class="info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 9l1.5-5h13L20 9M4 9h16v11H4zM9 20v-5h6v5" />
+                </svg>
+              </div>
               <h3>Restoran Teknolojileri</h3>
               <p>QR menü, sipariş ve sadakat sistemleriyle işletmeleri dijitalleştirmek.</p>
             </div>
             <div class="interest reveal">
-              <span>📈</span>
+              <div class="info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                  <path d="M10 6.5h4a3 3 0 0 1 3 3V14" />
+                </svg>
+              </div>
               <h3>İş Otomasyonu</h3>
               <p>Excel ile yürüyen muhasebe ve satın alma işlerini otomatik sistemlere taşımak.</p>
             </div>
             <div class="interest reveal">
-              <span>🤖</span>
+              <div class="info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="5" y="7" width="14" height="12" rx="3" />
+                  <path d="M12 3v4M9 12h.01M15 12h.01M9.5 16h5" />
+                </svg>
+              </div>
               <h3>Yapay Zekâ</h3>
               <p>Yapay zekâ destekli danışman özelliklerini yönetim panellerine entegre etmek.</p>
             </div>
             <div class="interest reveal">
-              <span>📱</span>
+              <div class="info-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 19h16M6 16l4-5 3 3 5-7" />
+                </svg>
+              </div>
               <h3>Dijital Pazarlama</h3>
               <p>Sosyal medya ve teslimat platformlarında marka görünürlüğünü artırmak.</p>
             </div>
@@ -147,12 +166,12 @@
 
       <section class="section">
         <div class="container">
-          <h2 class="section-title">Çalışma Prensiplerim</h2>
+          <h2 class="section-title">Çalışma Prensipleri</h2>
           <ul class="check-list">
-            <li>Hiçbir veri kaybolmamalı: her değişiklikten önce yedek ve onay</li>
-            <li>Her işlem kayıt altında: kim, ne zaman, neyi değiştirdi</li>
-            <li>Rol bazlı yetki: herkes sadece kendi alanını görür</li>
-            <li>Sade arayüz: teknik bilgisi olmayan kullanıcı da rahatça kullanabilmeli</li>
+            <li>Veri güvenliği: değişikliklerden önce yedek ve onay</li>
+            <li>İzlenebilirlik: her işlem kullanıcı ve zaman bilgisiyle kaydedilir</li>
+            <li>Rol bazlı yetki: her kullanıcı yalnızca kendi alanına erişir</li>
+            <li>Sade arayüz: teknik bilgisi olmayan kullanıcı için tasarım</li>
           </ul>
         </div>
       </section>

@@ -21,21 +21,6 @@
   --transition: 0.3s ease;
 }
 
-/* ---------- Açık tema (isteğe bağlı) ---------- */
-body.light {
-  --primary: #4f46e5;
-  --primary-dark: #3730a3;
-  --bg: #ffffff;
-  --bg-alt: #f4f5fb;
-  --text: #1f2937;
-  --text-muted: #6b7280;
-  --card: #ffffff;
-  --border: #e5e7eb;
-  --success: #16a34a;
-  --error: #dc2626;
-  --shadow: 0 4px 14px rgba(31, 41, 55, 0.08);
-}
-
 /* ---------- Temel ayarlar ---------- */
 *,
 *::before,
@@ -195,16 +180,6 @@ ul {
   color: var(--primary);
 }
 
-.theme-toggle {
-  background: var(--bg-alt);
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  font-size: 1.1rem;
-  cursor: pointer;
-}
-
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -362,11 +337,35 @@ ul {
   transform: translateY(-6px);
 }
 
-.info-icon,
-.interest span {
-  font-size: 2.4rem;
-  display: block;
-  margin-bottom: 0.8rem;
+.info-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 1rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(129, 140, 248, 0.12);
+  border: 1px solid rgba(129, 140, 248, 0.3);
+  color: var(--primary);
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.info-label {
+  display: inline-block;
+  min-width: 70px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
 }
 
 .info-card p,
@@ -527,7 +526,12 @@ ul {
 }
 
 .check-list li::before {
-  content: "✔";
+  content: "";
+  top: 1.35rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--accent);
   position: absolute;
   left: 0;
   color: var(--success);
@@ -869,6 +873,7 @@ ul {
 @media (max-width: 768px) {
   .nav-toggle {
     display: flex;
+    margin-left: auto;
   }
 
   .nav-links {
