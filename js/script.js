@@ -189,7 +189,7 @@ function initProjectFilters() {
 function initProjectDetails() {
   document.querySelectorAll(".details-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const details = btn.nextElementSibling;
+      const details = btn.closest(".project-body").querySelector(".project-details");
       const isOpen = details.classList.toggle("open");
       btn.textContent = isOpen ? "Detayları Gizle" : "Detayları Göster";
     });

@@ -1087,3 +1087,21 @@ ul {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Proje kartı bağlantıları ---------- */
+.card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.live-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.live-link:hover {
+  color: var(--accent);
+}
