@@ -7,15 +7,15 @@
   --primary: #818cf8;
   --primary-dark: #6366f1;
   --accent: #f97316;
-  --bg: #0b1120;
-  --bg-alt: #131c2e;
+  --bg: #000000;
+  --bg-alt: #0a0a0a;
   --text: #e5e7eb;
-  --text-muted: #94a3b8;
-  --card: #162034;
-  --border: #26324a;
+  --text-muted: #a3a3a3;
+  --card: #121212;
+  --border: #262626;
   --success: #22c55e;
   --error: #f87171;
-  --shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
   --shadow-lg: 0 16px 36px rgba(99, 102, 241, 0.28);
   --radius: 14px;
   --transition: 0.3s ease;
@@ -201,7 +201,7 @@ ul {
 /* ---------- Hero ---------- */
 .hero {
   padding: 5rem 0;
-  background: linear-gradient(135deg, var(--bg-alt) 0%, var(--bg) 100%);
+  background: var(--bg);
 }
 
 .hero-inner {
@@ -295,7 +295,8 @@ ul {
 }
 
 .page-header {
-  background: linear-gradient(135deg, #312e81 0%, #1e1b4b 55%, #7c2d12 130%);
+  background: #0a0a0a;
+  border-bottom: 1px solid var(--border);
   color: #fff;
   text-align: center;
   padding: 4rem 0;
@@ -409,7 +410,8 @@ ul {
 /* ---------- CTA ---------- */
 .cta {
   text-align: center;
-  background: linear-gradient(135deg, #312e81 0%, #1e1b4b 55%, #7c2d12 130%);
+  background: #0a0a0a;
+  border: 1px solid var(--border);
   color: #fff;
   padding: 3.5rem 2rem;
   border-radius: var(--radius);
@@ -421,9 +423,9 @@ ul {
 }
 
 .cta .btn-primary {
-  background: #fff;
-  color: #312e81;
-  border-color: #fff;
+  background: var(--primary-dark);
+  color: #fff;
+  border-color: var(--primary-dark);
 }
 
 /* ---------- Hakkımda ---------- */
@@ -799,7 +801,7 @@ ul {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: #060a14;
+  background: #000000;
   border-top: 1px solid var(--border);
   color: #d1d5db;
   padding: 1.8rem 0;
