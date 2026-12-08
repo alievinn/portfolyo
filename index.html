@@ -38,9 +38,9 @@
             <h2 class="typing-line"><span id="typingText"></span><span class="cursor">|</span></h2>
             <p class="lead">
               Bilgisayar mühendisiyim. Gerçek bir işletmenin günlük ihtiyaçlarından yola çıkarak web
-              siteleri, QR menü ve muhasebe ile şube yönetimi panelleri geliştiriyorum. Kâğıt ve
-              Excel ile yürüyen işleri, her yerden erişilebilen bulut tabanlı sistemlere
-              dönüştürmeyi seviyorum.
+              siteleri, QR menü, POS, kurye takibi, muhasebe ve şube yönetimi sistemleri
+              geliştiriyorum. Kâğıt ve Excel ile yürüyen işleri, her yerden erişilebilen bulut
+              tabanlı sistemlere dönüştürmeyi seviyorum.
             </p>
             <div class="hero-buttons">
               <a href="projects.html" class="btn btn-primary">Projelerimi Gör</a>
@@ -87,11 +87,68 @@
 
       <section class="section section-alt">
         <div class="container">
+          <h2 class="section-title">Gosht Yazılım Ekosistemi</h2>
+          <p class="section-sub">
+            Geliştirdiğim tüm modüller ortak bir bulut veritabanına bağlı çalışır. Bir şubede
+            girilen satış, muhasebede ve genel müdür panelinde anında görünür.
+          </p>
+          <figure class="showcase reveal">
+            <img
+              src="images/mimari.svg"
+              alt="Gosht modüllerinin Firebase üzerinden birbirine bağlandığı sistem mimarisi şeması"
+            />
+            <figcaption>Sistem mimarisi: 6 modül, tek veri kaynağı, otomatik yayınlama</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container process">
+          <figure class="process-img reveal">
+            <img
+              src="images/kod-editoru.svg"
+              alt="Muhasebe modülüne ait TypeScript kodunun görüldüğü kod editörü"
+            />
+          </figure>
+          <div>
+            <h2>Nasıl Çalışıyorum?</h2>
+            <ol class="steps">
+              <li>
+                <strong>Analiz</strong
+                ><span
+                  >İşletmenin günlük akışını dinler, Excel ve kâğıtta tutulan verileri
+                  incelerim.</span
+                >
+              </li>
+              <li>
+                <strong>Tasarım</strong
+                ><span
+                  >Ekranları ve veri yapısını sade, herkesin kullanabileceği şekilde
+                  planlarım.</span
+                >
+              </li>
+              <li>
+                <strong>Geliştirme</strong
+                ><span>React, Next.js ve TypeScript ile modül modül kodlarım.</span>
+              </li>
+              <li>
+                <strong>Test & Yayın</strong
+                ><span
+                  >Her değişikliği test eder, GitHub üzerinden Vercel'e otomatik yayınlarım.</span
+                >
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
           <h2 class="section-title">Kısaca Rakamlarla</h2>
           <div class="stats">
             <div class="stat">
-              <span class="stat-number" data-target="4">0</span>
-              <span class="stat-label">Canlı Proje</span>
+              <span class="stat-number" data-target="6">0</span>
+              <span class="stat-label">Yazılım Modülü</span>
             </div>
             <div class="stat">
               <span class="stat-number" data-target="10">0</span>
@@ -112,7 +169,10 @@
       <section class="section">
         <div class="container cta">
           <h2>İşletmeniz için bir sistem mi lazım?</h2>
-          <p>Web sitesi, QR menü veya yönetim paneli fikirleriniz için bana yazabilirsiniz.</p>
+          <p>
+            Web sitesi, QR menü, POS, kurye takibi veya yönetim paneli fikirleriniz için bana
+            yazabilirsiniz.
+          </p>
           <a href="contact.html" class="btn btn-primary">İletişime Geç</a>
         </div>
       </section>

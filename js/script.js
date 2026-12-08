@@ -186,7 +186,7 @@ function initSkillBars() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.style.width = entry.target.dataset.level + "%";
+          entry.target.classList.add("filled");
           observer.unobserve(entry.target);
         }
       });

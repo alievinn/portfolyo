@@ -1,36 +1,56 @@
-# BMG Dersi – Kişisel Portfolyo Web Sitesi
+# BMG Dersi – Kişisel Portfolyo Web Sitesi | Ali Evin
 
-Saf HTML5, CSS3 ve JavaScript ile (Bootstrap vb. hazır şablon kullanılmadan) hazırlanmış 4 sayfalı kişisel portfolyo sitesi.
+Canlı site: https://portfolyo-alievinn.vercel.app
+
+Saf HTML5, CSS3 ve JavaScript ile, Bootstrap vb. hiçbir hazır şablon ya da kütüphane kullanılmadan hazırlanmış 4 sayfalı kişisel portfolyo sitesi.
 
 ## Klasör Yapısı
 
 ```
 portfolyo/
-├── index.html        → Ana Sayfa
+├── index.html        → Ana Sayfa (tanıtım, sistem mimarisi, çalışma süreci, istatistikler)
 ├── about.html        → Hakkımda (özgeçmiş, eğitim, yetenekler, ilgi alanları)
-├── projects.html     → Projelerim (4 Gosht projesi, hover efektleri, filtreleme)
-├── contact.html      → İletişim (JavaScript doğrulamalı form)
+├── projects.html     → Projelerim (6 proje kartı, görsel + açıklama, hover efektleri, filtreleme)
+├── contact.html      → İletişim (JavaScript ile doğrulanan form)
 ├── css/
 │   └── style.css     → Tüm stiller (sayfa içi style="" kullanılmadı)
 ├── js/
 │   └── script.js     → Tüm dinamik özellikler
-├── images/           → Profil ve proje görselleri (SVG)
-├── .prettierrc       → Prettier ayarları
+├── images/           → Profil, proje, mimari ve kod editörü görselleri (SVG)
+├── .vscode/          → Live Server ve Prettier ayarları / önerilen eklentiler
+├── .prettierrc       → Prettier biçimlendirme kuralları
 └── README.md
 ```
 
-## Özellikler
+## Ödev Gereksinimleri Kontrol Listesi
 
-- **Ortak Navbar:** Tüm sayfalarda aynı menü; bulunulan sayfa otomatik işaretlenir, mobilde hamburger menüye dönüşür.
-- **Hover efektleri (projects.html):** Kart yukarı kalkar ve gölgelenir, görsel büyür/döner, üzerine "İncele →" katmanı gelir.
-- **JavaScript özellikleri:** yazı yazma efekti, açık/koyu tema (tercih hatırlanır), sayaç animasyonu, kaydırınca beliren kartlar, animasyonlu yetenek çubukları, proje filtreleme, proje detaylarını aç/kapat, yukarı çık butonu.
-- **Form doğrulama (contact.html):** boş alan kontrolü, e-posta format kontrolü (regex), minimum uzunluk kontrolleri; hatada alan altında uyarı + `alert`, başarılı gönderimde mesaj gösterilir ve form sıfırlanır.
-- **Duyarlı tasarım:** masaüstü, tablet ve mobil uyumlu.
+| Gereksinim                        | Karşılandığı yer                                                                                                     |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| En az 4 HTML sayfası              | `index.html`, `about.html`, `projects.html`, `contact.html`                                                          |
+| Ortak gezinme çubuğu (Navbar)     | Tüm sayfalarda aynı menü; aktif sayfa işaretlenir, mobilde hamburger menü                                            |
+| Hazır şablon yok, harici CSS      | Tüm tasarım `css/style.css` içinde; hiçbir sayfada `style=""` yok                                                    |
+| Özgeçmiş, eğitim, ilgi alanları   | `about.html`                                                                                                         |
+| En az 3 proje (görsel + açıklama) | `projects.html` – 6 proje                                                                                            |
+| Hover efektleri                   | Proje kartı yükselir ve gölgelenir, görsel büyür, "İncele →" katmanı belirir                                         |
+| Harici `script.js`                | `js/script.js` – yazı efekti, tema, sayaç, kaydırma animasyonu, yetenek çubukları, filtre, detay aç/kapa, yukarı çık |
+| Boş alan kontrolü                 | İletişim formunda tüm alanlar denetlenir                                                                             |
+| E-posta geçerlilik kontrolü       | Regex ile kontrol (`ad@alan.com`)                                                                                    |
+| Uyarı ve form sıfırlama           | Hatalı durumda alan altı uyarı + `alert`; başarılı gönderimde mesaj ve `form.reset()`                                |
+| VS Code, Live Server, Prettier    | `.vscode/` ayarları ve `.prettierrc`; kodlar Prettier ile biçimlendirildi                                            |
+| Klasör hiyerarşisi                | `css/`, `js/`, `images/`                                                                                             |
+| Teslim                            | GitHub deposu: https://github.com/alievinn/portfolyo                                                                 |
+
+## Projeler
+
+1. **Gosht Burger Web Sitesi** – menü, şubeler, franchise başvurusu, sepet
+2. **Gosht QR Menü** – QR kod ile açılan dijital menü
+3. **Gosht Muhasebe** – 10 modüllü bulut tabanlı muhasebe sistemi
+4. **Gosht Şube Yönetimi** – genel müdür paneli ve şube bazlı yetki
+5. **Gosht Restoran POS Sistemi** – masa, paket ve ödeme yönetimi
+6. **Gosht Kurye Takip Modülü** – sipariş atama ve teslimat takibi
 
 ## Çalıştırma
 
-1. Klasörü Visual Studio Code ile açın.
-2. `Live Server` eklentisini kurun, `index.html` üzerinde sağ tık → **Open with Live Server**.
-3. Kodları biçimlendirmek için `Prettier - Code formatter` eklentisi ile `Shift + Alt + F` kullanabilirsiniz.
-
-> Not: Canlı site: https://portfolyo-alievinn.vercel.app
+1. Klasörü Visual Studio Code ile açın (önerilen eklentiler otomatik önerilir).
+2. `index.html` üzerinde sağ tık → **Open with Live Server**.
+3. Kaydettiğinizde Prettier kodu otomatik biçimlendirir.

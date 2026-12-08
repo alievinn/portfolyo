@@ -957,3 +957,126 @@ ul {
 .feature-list li {
   margin-bottom: 0.25rem;
 }
+
+/* ---------- Bölüm alt başlığı ---------- */
+.section-sub {
+  max-width: 680px;
+  margin: -1.2rem auto 2.5rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* ---------- Mimari görseli ---------- */
+.showcase {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.showcase img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.showcase figcaption {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.8rem;
+}
+
+/* ---------- Çalışma süreci ---------- */
+.process {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.process-img img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition);
+}
+
+.process-img img:hover {
+  transform: scale(1.02);
+}
+
+.process h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.steps {
+  list-style: none;
+  counter-reset: adim;
+}
+
+.steps li {
+  counter-increment: adim;
+  position: relative;
+  padding: 0 0 1.4rem 3.4rem;
+}
+
+.steps li::before {
+  content: counter(adim);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  background: var(--primary-dark);
+  color: #fff;
+}
+
+.steps strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.steps span {
+  color: var(--text-muted);
+}
+
+/* ---------- Yetenek çubuğu doluluk oranları (JS "filled" sınıfı ekler) ---------- */
+.skill-fill.filled[data-level="60"] {
+  width: 60%;
+}
+.skill-fill.filled[data-level="65"] {
+  width: 65%;
+}
+.skill-fill.filled[data-level="70"] {
+  width: 70%;
+}
+.skill-fill.filled[data-level="75"] {
+  width: 75%;
+}
+.skill-fill.filled[data-level="80"] {
+  width: 80%;
+}
+.skill-fill.filled[data-level="85"] {
+  width: 85%;
+}
+.skill-fill.filled[data-level="90"] {
+  width: 90%;
+}
+.skill-fill.filled[data-level="95"] {
+  width: 95%;
+}
+.skill-fill.filled[data-level="100"] {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .process {
+    grid-template-columns: 1fr;
+  }
+}
